@@ -1,0 +1,15 @@
+{
+  "n_linhas": 1460,
+  "n_treino": 1168,
+  "n_teste": 292,
+  "r2": 0.79,
+  "mae": 0.696,
+  "rmse": 0.905,
+  "mae_ingenuo": 1.639,
+  "efeitos_por_unidade": {
+    "umidade": -0.0962,
+    "chuva_mm": -0.0645,
+    "nebulosidade": -0.0222,
+    "temp_ontem": 0.2857
+  }
+}

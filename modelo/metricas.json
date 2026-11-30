@@ -1,0 +1,21 @@
+{
+  "mae_teste": 0.73,
+  "r2_teste": 0.828,
+  "mae_baseline_media": 1.848,
+  "n_treino": 1200,
+  "n_teste": 300,
+  "faixa_treino": {
+    "umidade": [
+      52.2,
+      98.3
+    ],
+    "pressao": [
+      1004.2,
+      1019.7
+    ],
+    "vento": [
+      0.76,
+      7.14
+    ]
+  }
+}
